@@ -1,0 +1,14 @@
+{
+  "name": "timeline-component-repo",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:lib": "npm run dev -w @mycompany/timeline-chart-table",
+    "build:lib": "npm run build -w @mycompany/timeline-chart-table",
+    "dev:18": "npm run dev -w playground-react18",
+    "dev:19": "npm run dev -w playground-react19"
+  }
+}
